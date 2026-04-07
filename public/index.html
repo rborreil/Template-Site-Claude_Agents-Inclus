@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Votre entreprise — Solutions professionnelles pour TPE et PME. Accompagnement sur mesure, résultats concrets.">
+  <meta name="theme-color" content="#2563eb">
+  <title>NomClient — Solutions pour votre entreprise</title>
+
+  <!-- Favicon (remplacer par celui du client) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#x1F680;</text></svg>">
+
+  <!-- Google Fonts — Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS (ordre important) -->
+  <link rel="stylesheet" href="../src/css/variables.css">
+  <link rel="stylesheet" href="../src/css/reset.css">
+  <link rel="stylesheet" href="../src/css/layout.css">
+  <link rel="stylesheet" href="../src/css/components.css">
+  <link rel="stylesheet" href="../src/css/utilities.css">
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" aria-label="Accueil">NomClient</a>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="main-nav" role="navigation" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== HERO ====== -->
+    <section class="section hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title" class="hero__title">Développez votre activité avec un partenaire de confiance</h1>
+        <p class="hero__subtitle">
+          Nous accompagnons les TPE et PME avec des solutions simples, efficaces et adaptées à vos besoins.
+        </p>
+        <div class="flex justify-center gap-md">
+          <a href="#contact" class="btn btn--primary">Nous contacter</a>
+          <a href="#services" class="btn btn--outline">Nos services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SERVICES ====== -->
+    <section id="services" class="section section--alt" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="services-title" class="section__title">Nos services</h2>
+          <p class="section__subtitle">Des solutions adaptées pour chaque besoin</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">&#x1F3AF;</div>
+            <h3 class="card__title">Conseil</h3>
+            <p class="card__text">
+              Un accompagnement stratégique pour identifier vos priorités et structurer votre croissance.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">&#x1F4BB;</div>
+            <h3 class="card__title">Développement web</h3>
+            <p class="card__text">
+              Des sites performants, modernes et optimisés pour convertir vos visiteurs en clients.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">&#x1F4C8;</div>
+            <h3 class="card__title">Marketing digital</h3>
+            <p class="card__text">
+              Des campagnes ciblées pour augmenter votre visibilité et générer des résultats mesurables.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CONTACT ====== -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="contact-title" class="section__title">Contactez-nous</h2>
+          <p class="section__subtitle">Un projet en tête ? Parlons-en.</p>
+        </div>
+
+        <form class="form" action="#" method="POST" novalidate>
+          <div class="form__group">
+            <label for="name" class="form__label">Nom complet</label>
+            <input type="text" id="name" name="name" class="form__input" placeholder="Jean Dupont" required autocomplete="name">
+          </div>
+
+          <div class="form__group">
+            <label for="email" class="form__label">Adresse email</label>
+            <input type="email" id="email" name="email" class="form__input" placeholder="jean@exemple.fr" required autocomplete="email">
+          </div>
+
+          <div class="form__group">
+            <label for="message" class="form__label">Votre message</label>
+            <textarea id="message" name="message" class="form__textarea" placeholder="Décrivez votre projet..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary form__submit">Envoyer le message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p>&copy; 2026 NomClient. Tous droits réservés.</p>
+      <nav aria-label="Liens du pied de page">
+        <ul class="flex gap-lg">
+          <li><a href="#" class="footer__link">Mentions légales</a></li>
+          <li><a href="#" class="footer__link">Confidentialité</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="../src/js/main.js" defer></script>
+</body>
+</html>
