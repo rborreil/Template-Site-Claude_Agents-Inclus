@@ -83,4 +83,4 @@ Offre valable 30 jours.
 - [ ] Aucun témoignage, chiffre ou référence non vérifiés
 - [ ] Une seule prochaine étape
 
-Puis montrer la proposition à Rob avec la liste des hypothèses à confirmer. Pour la version client, proposer `/export-pdf` (mise en page avec `03-commercial/print-sources/print-base.css`, `--mention ""`, sortie dans `exports/`).
+Puis montrer la proposition à Rob avec la liste des hypothèses à confirmer. Pour la version client, proposer `/partenaire-numerique:export-pdf` (mise en page avec `03-commercial/print-sources/print-base.css`, `--mention ""`, sortie dans `exports/`).

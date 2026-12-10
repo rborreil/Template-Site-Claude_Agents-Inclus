@@ -28,6 +28,9 @@ Les noms sont préfixés par `partenaire-numerique:`.
 | Skill | `/partenaire-numerique:debug-form`  | Diagnostic de formulaire      | |
 | Skill | `/partenaire-numerique:new-section` | Scaffolding d'une section     | |
 | Skill | `/partenaire-numerique:pre-deploy`  | Checklist express pré-déploiement | |
+| Skill | `/partenaire-numerique:prototype-client` | Prototype de prospection (noindex, bandeau, simulations signalées, 4 docs) | |
+| Skill | `/partenaire-numerique:proposition-commerciale` | Proposition chiffrée depuis le catalogue et les abonnements | |
+| Skill | `/partenaire-numerique:export-pdf` | Export HTML vers PDF A4 (`scripts/render.py`) | |
 
 Les agents lisent le `CLAUDE.md` du projet pour en suivre les conventions.
 

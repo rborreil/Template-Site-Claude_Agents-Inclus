@@ -66,7 +66,7 @@ Les agents d'audit sont en lecture seule (champ `tools` du frontmatter) : ils pr
 | `/new-section`| Scaffolding d'une section     | `frontend-builder`   |
 | `/pre-deploy` | Checklist express pre-deploy  | `deployment-checker`  |
 
-### Skills metier (activite commerciale)
+### Skills metier (activite commerciale, dans le meme plugin)
 
 | Skill                      | Role                                                             |
 |----------------------------|------------------------------------------------------------------|
