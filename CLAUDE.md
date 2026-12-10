@@ -43,7 +43,9 @@ src/img/              -> Images du projet
 
 ## Systeme agents & skills
 
-### Agents (.claude/agents/) — Missions autonomes
+Les agents et skills vivent dans le plugin `partenaire-numerique` (`plugins/partenaire-numerique/`), publie par le marketplace `rborreil-plugins` de ce depot. `.claude/settings.json` l'active pour ce projet ; pour l'avoir dans tous les projets, voir `plugins/partenaire-numerique/README.md`. Dans une session, leurs noms sont prefixes : agent `partenaire-numerique:ui-auditor`, skill `/partenaire-numerique:audit-ui`.
+
+### Agents (plugins/partenaire-numerique/agents/) — Missions autonomes
 
 | Agent               | Role                                     | Quand l'utiliser                                  | Outils / modele              |
 |---------------------|------------------------------------------|---------------------------------------------------|------------------------------|
@@ -55,7 +57,7 @@ src/img/              -> Images du projet
 
 Les agents d'audit sont en lecture seule (champ `tools` du frontmatter) : ils produisent un rapport, les corrections passent par `bug-hunter` ou `frontend-builder`.
 
-### Skills (.claude/skills/<nom>/SKILL.md) — Operations rapides
+### Skills (plugins/partenaire-numerique/skills/<nom>/SKILL.md) — Operations rapides
 
 | Skill         | Role                          | Complement de        |
 |---------------|-------------------------------|----------------------|

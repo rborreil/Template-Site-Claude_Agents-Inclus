@@ -1,0 +1,12 @@
+{
+  "name": "rborreil-plugins",
+  "description": "Plugins personnels de Rob (partenaire numérique pour TPE/PME)",
+  "owner": { "name": "Rob", "url": "https://github.com/rborreil" },
+  "plugins": [
+    {
+      "name": "partenaire-numerique",
+      "source": "./plugins/partenaire-numerique",
+      "description": "Agents et skills pour construire, auditer, corriger et livrer des sites vitrines de TPE/PME."
+    }
+  ]
+}

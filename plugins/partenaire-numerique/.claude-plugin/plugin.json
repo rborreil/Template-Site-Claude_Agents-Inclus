@@ -1,0 +1,9 @@
+{
+  "name": "partenaire-numerique",
+  "displayName": "Partenaire numérique (Rob)",
+  "version": "1.0.0",
+  "description": "Agents et skills de Rob pour construire, auditer, corriger et livrer des sites vitrines de TPE/PME.",
+  "author": { "name": "Rob", "url": "https://github.com/rborreil" },
+  "repository": "https://github.com/rborreil/Template-Site-Claude_Agents-Inclus",
+  "keywords": ["site-vitrine", "tpe-pme", "audit", "accessibilite", "deploiement"]
+}

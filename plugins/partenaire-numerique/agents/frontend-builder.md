@@ -24,7 +24,7 @@ Tu ne touches PAS a `variables.css` ni a `reset.css` sauf si explicitement deman
 
 ## Avant de coder
 
-1. **Lis le CLAUDE.md** a la racine pour connaitre les conventions
+1. **Lis le CLAUDE.md** a la racine du projet pour connaitre ses conventions (s il n y en a pas, applique les conventions par defaut : BEM, tokens CSS, mobile-first)
 2. **Lis `variables.css`** pour utiliser les tokens existants (couleurs, espacements, typo)
 3. **Lis le fichier cible** (ex: `index.html`) pour comprendre la structure en place
 

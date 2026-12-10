@@ -1,12 +1,12 @@
 ---
 name: pre-deploy
-description: Checklist express pre-deploiement, verifie les bloquants en 1 minute et rend un verdict GO / NO-GO. Utiliser juste avant une mise en ligne. Pour la checklist complete, deleguer a l'agent deployment-checker.
+description: Checklist express pre-deploiement, verifie les bloquants en 1 minute et rend un verdict GO / NO-GO. Utiliser juste avant une mise en ligne. Pour la checklist complete, deleguer a l'agent partenaire-numerique:deployment-checker.
 allowed-tools: Read, Grep, Glob
 ---
 
 # Skill : Pre-deploy
 
-Verification rapide avant mise en ligne. Pour un audit complet, utilise l'agent `deployment-checker`.
+Verification rapide avant mise en ligne. Pour un audit complet, utilise l'agent `partenaire-numerique:deployment-checker`.
 
 ## Etapes
 
