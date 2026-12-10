@@ -1,13 +1,13 @@
 ---
 name: audit-ui
-description: Audit express UI du site vitrine (responsive, accessibilite, coherence CSS) en 10 points. Utiliser apres l'ajout d'une section ou avant de montrer une page au client. Pour un audit complet, deleguer a l'agent ui-auditor.
+description: Audit express UI du site vitrine (responsive, accessibilite, coherence CSS) en 10 points. Utiliser apres l'ajout d'une section ou avant de montrer une page au client. Pour un audit complet, deleguer a l'agent partenaire-numerique:ui-auditor.
 argument-hint: "[fichier.html]"
 allowed-tools: Read, Grep, Glob
 ---
 
 # Skill : Audit UI
 
-Audit express de l'interface. Pour un audit complet, utilise l'agent `ui-auditor`.
+Audit express de l'interface. Pour un audit complet, utilise l'agent `partenaire-numerique:ui-auditor`.
 
 ## Etapes
 

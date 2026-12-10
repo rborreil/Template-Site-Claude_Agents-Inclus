@@ -1,0 +1,50 @@
+<!-- ============================================================
+     Bandeau « prototype » : à placer sur chaque page.
+     Remplacer [PROSPECT] et la liste de la fenêtre.
+     ============================================================ -->
+
+<!-- Dans <head> -->
+<!-- Prototype non officiel : ne pas indexer. À retirer en production. -->
+<meta name="robots" content="noindex, nofollow">
+
+<!-- Juste après <body> -->
+<div class="proto-bar">Prototype de démonstration non officiel : textes, photos et prix illustratifs, à valider par [PROSPECT]. <button type="button" data-open-proto>Ce qui est simulé</button></div>
+
+<!-- Avant </body> -->
+<button class="proto-fab" type="button" data-open-proto>Prototype</button>
+<dialog id="proto-dialog" aria-labelledby="proto-title">
+  <button class="dialog__close" type="button" data-close aria-label="Fermer">×</button>
+  <h2 id="proto-title">Ce prototype est une démo</h2>
+  <p>Il sert à visualiser une direction artistique et des parcours. Rien n’est connecté à un service réel.</p>
+  <ul>
+    <li><strong>[Contenu]</strong> : textes, prix et descriptions fictifs.</li>
+    <li><strong>[Formulaire]</strong> : validation réelle, envoi simulé, aucune donnée transmise ni stockée.</li>
+    <li><strong>Infos pratiques</strong> : adresse exacte, horaires et contacts à confirmer.</li>
+    <li><strong>Photos</strong> : banque d’images, à remplacer par des photos du lieu.</li>
+  </ul>
+  <button type="button" data-close>Compris</button>
+</dialog>
+
+<!-- Dans le pied de page -->
+<p>Prototype de démonstration non officiel, réalisé dans le cadre d’une proposition commerciale. Aucune affiliation validée : aucun formulaire ne transmet de données.</p>
+
+<style>
+  .proto-bar { background: var(--ink, #242323); color: #fff; font-size: .85rem; text-align: center; padding: .5rem 1rem; }
+  .proto-bar button { background: none; border: 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; min-height: 44px; }
+  .proto-fab { position: fixed; right: 1rem; bottom: 1rem; z-index: 50; min-height: 44px; padding: .5rem 1rem; border-radius: 999px; }
+  @media (max-width: 759px) { .proto-fab { display: none; } }
+  @media print { .proto-bar, .proto-fab { display: none !important; } }
+</style>
+
+<script>
+  (function () {
+    var dlg = document.getElementById('proto-dialog');
+    if (!dlg) return;
+    document.querySelectorAll('[data-open-proto]').forEach(function (b) {
+      b.addEventListener('click', function () { dlg.showModal(); });
+    });
+    dlg.querySelectorAll('[data-close]').forEach(function (b) {
+      b.addEventListener('click', function () { dlg.close(); });
+    });
+  })();
+</script>

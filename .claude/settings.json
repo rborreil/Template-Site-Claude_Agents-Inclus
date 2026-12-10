@@ -1,0 +1,11 @@
+{
+  "extraKnownMarketplaces": {
+    "rborreil-plugins": {
+      "source": { "source": "github", "repo": "rborreil/Template-Site-Claude_Agents-Inclus" },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "partenaire-numerique@rborreil-plugins": true
+  }
+}
