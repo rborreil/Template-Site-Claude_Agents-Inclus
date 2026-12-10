@@ -1,6 +1,9 @@
 ---
 name: ui-auditor
-description: Audite la qualite UI/UX, l'accessibilite, le responsive et le SEO du site
+description: Audit complet UI/UX, accessibilite (WCAG 2.1 AA), responsive et SEO du site vitrine, en lecture seule, avec un rapport et des fixes prets a copier. Use proactively apres chaque phase de construction et avant une revue.
+tools: Read, Grep, Glob
+model: sonnet
+color: purple
 ---
 
 # Agent : UI Auditor

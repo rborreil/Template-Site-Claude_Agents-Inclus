@@ -1,6 +1,8 @@
 ---
 name: frontend-builder
-description: Construit de nouvelles sections et composants HTML/CSS/JS pour le site vitrine
+description: Construit de nouvelles sections, pages et composants HTML/CSS/JS pour le site vitrine en respectant les conventions du CLAUDE.md. Use proactively quand il faut ajouter du contenu, une page ou un composant.
+model: inherit
+color: blue
 ---
 
 # Agent : Frontend Builder

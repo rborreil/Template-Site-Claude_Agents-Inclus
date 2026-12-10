@@ -45,15 +45,17 @@ src/img/              -> Images du projet
 
 ### Agents (.claude/agents/) — Missions autonomes
 
-| Agent               | Role                                     | Quand l'utiliser                                  |
-|---------------------|------------------------------------------|---------------------------------------------------|
-| `frontend-builder`  | Construit sections et composants         | Ajout de contenu, nouvelle page, nouveau composant |
-| `ui-auditor`        | Audit complet UI/UX/A11y/SEO            | Apres chaque phase de dev, avant review           |
-| `bug-hunter`        | Detecte et corrige les bugs             | Quand quelque chose ne marche pas ou audit general |
-| `reviewer`          | Revue de code qualite avant livraison   | Avant livraison client, apres gros changements    |
-| `deployment-checker`| Checklist pre-mise en production        | Dernier check avant deploiement                   |
+| Agent               | Role                                     | Quand l'utiliser                                  | Outils / modele              |
+|---------------------|------------------------------------------|---------------------------------------------------|------------------------------|
+| `frontend-builder`  | Construit sections et composants         | Ajout de contenu, nouvelle page, nouveau composant | Tous / modele de la session  |
+| `ui-auditor`        | Audit complet UI/UX/A11y/SEO            | Apres chaque phase de dev, avant review           | Lecture seule / sonnet       |
+| `bug-hunter`        | Detecte et corrige les bugs             | Quand quelque chose ne marche pas ou audit general | Tous / modele de la session  |
+| `reviewer`          | Revue de code qualite avant livraison   | Avant livraison client, apres gros changements    | Lecture seule / sonnet       |
+| `deployment-checker`| Checklist pre-mise en production        | Dernier check avant deploiement                   | Lecture + Bash / haiku       |
 
-### Skills (.claude/skills/) — Operations rapides
+Les agents d'audit sont en lecture seule (champ `tools` du frontmatter) : ils produisent un rapport, les corrections passent par `bug-hunter` ou `frontend-builder`.
+
+### Skills (.claude/skills/<nom>/SKILL.md) — Operations rapides
 
 | Skill         | Role                          | Complement de        |
 |---------------|-------------------------------|----------------------|

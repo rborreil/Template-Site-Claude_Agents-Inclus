@@ -1,6 +1,8 @@
 ---
 name: audit-ui
-description: Audit rapide UI — responsive, accessibilite, coherence CSS en 2 minutes
+description: Audit express UI du site vitrine (responsive, accessibilite, coherence CSS) en 10 points. Utiliser apres l'ajout d'une section ou avant de montrer une page au client. Pour un audit complet, deleguer a l'agent ui-auditor.
+argument-hint: "[fichier.html]"
+allowed-tools: Read, Grep, Glob
 ---
 
 # Skill : Audit UI
