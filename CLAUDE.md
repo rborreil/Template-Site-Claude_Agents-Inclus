@@ -66,6 +66,14 @@ Les agents d'audit sont en lecture seule (champ `tools` du frontmatter) : ils pr
 | `/new-section`| Scaffolding d'une section     | `frontend-builder`   |
 | `/pre-deploy` | Checklist express pre-deploy  | `deployment-checker`  |
 
+### Skills metier (activite commerciale)
+
+| Skill                      | Role                                                             |
+|----------------------------|------------------------------------------------------------------|
+| `/prototype-client`        | Prototype de prospection : noindex, bandeau, simulations signalees, 4 docs |
+| `/proposition-commerciale` | Proposition chiffree depuis le catalogue et les abonnements      |
+| `/export-pdf`              | Export HTML vers PDF A4 (script unique `scripts/render.py`)      |
+
 ### Ordre de mobilisation sur un projet client
 
 ```
