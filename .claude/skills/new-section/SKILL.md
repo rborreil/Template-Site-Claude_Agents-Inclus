@@ -1,6 +1,8 @@
 ---
 name: new-section
-description: Scaffolde une nouvelle section HTML + CSS en respectant les conventions du projet
+description: Scaffolde une nouvelle section HTML + CSS en respectant les conventions du projet (BEM, tokens, mobile-first). Utiliser quand on ajoute une section a une page (temoignages, tarifs, FAQ...).
+argument-hint: "[nom-section] [contenu souhaite]"
+allowed-tools: Read, Grep, Glob
 ---
 
 # Skill : New Section

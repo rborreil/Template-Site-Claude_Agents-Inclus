@@ -1,6 +1,8 @@
 ---
 name: bug-hunter
-description: Detecte et corrige les bugs HTML, CSS et JS du site vitrine
+description: Detecte et corrige les bugs HTML, CSS et JS du site vitrine (fonctionnels et visuels, pas stylistiques). Use proactively quand quelque chose ne marche pas ou apres un audit qui signale des problemes.
+model: inherit
+color: red
 ---
 
 # Agent : Bug Hunter

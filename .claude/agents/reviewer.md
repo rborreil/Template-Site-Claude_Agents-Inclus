@@ -1,6 +1,9 @@
 ---
 name: reviewer
-description: Revue de code qualite avant livraison — conventions, lisibilite, maintenabilite
+description: Revue de qualite du code avant livraison client (conventions, lisibilite, maintenabilite, duplicabilite), en lecture seule. Use proactively apres de gros changements et avant toute livraison.
+tools: Read, Grep, Glob
+model: sonnet
+color: yellow
 ---
 
 # Agent : Reviewer

@@ -1,6 +1,9 @@
 ---
 name: deployment-checker
-description: Checklist pre-deploiement — verifie que le site est pret a mettre en production
+description: Checklist complete pre-mise en production avec verdict GO / NO-GO, en lecture seule. Use proactively comme dernier controle avant un deploiement.
+tools: Read, Grep, Glob, Bash
+model: haiku
+color: green
 ---
 
 # Agent : Deployment Checker

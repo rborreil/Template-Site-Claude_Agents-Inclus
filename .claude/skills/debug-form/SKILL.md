@@ -1,6 +1,8 @@
 ---
 name: debug-form
-description: Diagnostic et correction des problemes de formulaire HTML — validation, accessibilite, UX
+description: Diagnostic et correction des problemes de formulaire HTML (validation, accessibilite, UX). Utiliser quand un formulaire ne s'envoie pas, valide mal ou affiche mal ses erreurs.
+argument-hint: "[fichier.html]"
+allowed-tools: Read, Grep, Glob
 ---
 
 # Skill : Debug Form
